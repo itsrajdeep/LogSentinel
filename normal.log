@@ -1,0 +1,1 @@
+192.0.2.21 - - [22/Dec/2026:20:30:30 +0530] "GET /images/logo.svg HTTP/1.1" 200 1230 "https://portal.example/courses" "Mozilla/5.0 (X11; Linux x86_64)"
